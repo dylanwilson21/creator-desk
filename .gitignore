@@ -1,0 +1,10 @@
+*.json
+*.env
+.env*
+*.jpg
+*.png
+*.mov
+*.mp4
+.DS_Store
+private/
+backups/
